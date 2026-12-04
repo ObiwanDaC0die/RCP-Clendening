@@ -14,6 +14,8 @@ Tracking Risk Communication Plan performance
 
 ## Risk Communication Objectives
 
+The six objectives are defined in Chapter 2 (OBJ-01 through OBJ-06). They are repeated here for formulation context; Chapter 2 controls the proposed identifiers.
+
 The Clendening Dam Risk Communication Plan is intended to achieve the following objectives:
 
 - Improve operational understanding and working relationships with downstream agricultural stakeholders. Improve communication with downstream agricultural stakeholders by providing clear, consistent, and technically accurate information regarding reservoir operations, applicable Water Control Manual requirements, available water-level and release data, hydrologic conditions, and the limits of USACE authority.
@@ -103,7 +105,11 @@ Supporting measures include:
 - M-18, Visitor Center Displays.
 - M-19, Marina Displays.
 
-The Balanced Effort Strategy is intended to achieve the greatest practical communication benefit relative to available staffing, funding, and implementation capacity. Detailed measure definitions, selection status, and implementation crosswalks are provided in Appendix C and maintained in the RCP Clendening Measures Alternatives Workbook.
+The Balanced Effort Strategy is intended to achieve the greatest practical communication benefit relative to available staffing, funding, and implementation capacity. Detailed measure definitions, selection status, and implementation crosswalks are provided in Appendix F and maintained in the RCP Clendening Measures Alternatives Workbook.
+
+## Screening and feasibility
+
+The following proposed screening considerations operationalize the constraints in Chapter 2: consistency with applicable authorities and approved operating rules; technical accuracy and release authorization; feasibility within staffing, funding and coordination capacity; relevance to at least one planning objective; and ability to reach intended audiences through accessible channels. No Action remains the comparison baseline. No additional alternative is documented as formally screened out. Measures not selected for Alternative E remain available for future consideration; their exclusion does not establish infeasibility. Confirm screening decisions with the planning team.
 
 ## Evaluation Criteria
 
@@ -114,7 +120,7 @@ The alternatives were evaluated using the following criteria:
 - Effectiveness: Expected ability to improve stakeholder understanding, coordination, preparedness, and confidence in official information.
 - Efficiency: Expected communication benefit relative to staffing requirements, funding needs, and implementation effort.
 
-Table 4.2. Alternative Evaluation Results
+Table 3.2. Alternative Evaluation Results
 
 | Alternative | Acceptability | Completeness | Effectiveness | Efficiency | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -124,7 +130,19 @@ Table 4.2. Alternative Evaluation Results
 | Alt D: Interagency Focus | 3 | 2 | 2 | 2 | 9 |
 | Alt E: Balanced Effort | 3 | 3 | 3 | 3 | 12 |
 
-The ratings in Table 4.2 are qualitative planning judgments based on the July 2026 Risk Communication Workshop, identified communication gaps, implementation constraints, anticipated staffing and funding availability, and expected coordination requirements. The ratings are intended to support selection of a practical communication approach and do not represent a quantitative risk analysis or cost estimate.
+The ratings in Table 3.2 are qualitative planning judgments based on the July 2026 Risk Communication Workshop, identified communication gaps, implementation constraints, anticipated staffing and funding availability, and expected coordination requirements. The ratings are intended to support selection of a practical communication approach and do not represent a quantitative risk analysis or cost estimate.
+
+### Proposed interpretation of existing evaluation ratings
+
+The existing scores are retained unchanged. The following explanations are a proposed reconstruction from the draft alternative descriptions, not contemporaneous scoring records. Confirm the rubric (including whether 1, 2 and 3 mean low, moderate and high) and rationale with the planning team.
+
+| Alternative | Acceptability | Completeness | Effectiveness | Efficiency |
+|---|---|---|---|---|
+| A | Continues existing practices | Limited objective coverage | Limited incremental improvement | Low expected incremental benefit; confirm rationale given low incremental cost |
+| B | Resource and coordination demands; confirm whether this belongs under acceptability rather than efficiency | Broad coverage | Broad potential reach | High anticipated resource demands |
+| C | Generally compatible with existing channels | Public-focused coverage | Targeted public benefits | Moderate anticipated resource demands and benefits |
+| D | Generally compatible with partner coordination | Agency-focused coverage | Targeted coordination benefits | Moderate anticipated resource demands and benefits |
+| E | Uses existing channels and partner relationships | Broad objective coverage | Combines public and interagency benefits | Expected favorable balance of effort and benefit; not a quantified cost-effectiveness finding |
 
 ## Selected Plan
 
@@ -142,7 +160,7 @@ The Balanced Effort Strategy is preferred over the other alternatives for the fo
 - The Interagency Coordination and Agency Roles Focus Alternative does not adequately address public awareness of downstream flood risk, dam safety, or household preparedness.
 - The Balanced Effort Strategy addresses all RCP objectives through focused, sustainable, and repeatable measures.
 
-Implementation of the selected alternative is described in Section 5.
+Implementation of the selected alternative is described in Chapter 4.
 
 
 ## Measure-Level Alternatives Crosswalk
@@ -153,8 +171,69 @@ The No Action Alternative retains existing baseline activities but does not enha
 
 The Balanced Effort Strategy combines mandatory baseline measures with the primary and supporting measures that provide the greatest expected benefit while remaining compatible with anticipated staffing, funding, operational, technical, and Public Affairs constraints.
 
-The detailed measure-level alternatives crosswalk is maintained in Appendix C and the RCP Clendening Measures Alternatives Workbook.
+The detailed measure-level alternatives crosswalk is maintained in Appendix F and the RCP Clendening Measures Alternatives Workbook.
 
 
 
-> Review task: verify screening, scoring, mandatory measures and cross-references.
+### Measure and objective crosswalk
+
+Table 3.3 reproduces the classifications in alternatives.csv. Objective links are proposed analytical assignments based on measure names and Chapter 2 objectives, not approved workbook fields. B = existing baseline; M = mandatory/program baseline; P = primary; S = supporting; — = not included.
+
+| ID | Measure | A | B | C | D | E | Proposed objective links |
+|---|---|---|---|---|---|---|---|
+| M-01 | Tributary Flooding Education | — | P | P | S | P | OBJ-01, OBJ-06 |
+| M-02 | Dam Safety Awareness Campaign | — | P | P | S | P | OBJ-03, OBJ-05 |
+| M-03 | Flood Benefit Messaging | — | P | P | — | P | OBJ-05, OBJ-06 |
+| M-04 | Community Partnerships | — | P | S | P | S | OBJ-01, OBJ-02, OBJ-04 |
+| M-05 | Volunteer Event Participation | B | P | P | — | P | OBJ-03, OBJ-05 |
+| M-06 | Contact Lists & Communication Networks | — | P | S | P | P | OBJ-01, OBJ-02, OBJ-04 |
+| M-07 | Public Meetings | — | P | — | — | — | OBJ-01, OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-08 | Open Houses | — | P | — | — | — | OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-09 | Dam Tours | — | P | S | — | — | OBJ-03, OBJ-05, OBJ-06 |
+| M-10 | Tabletop Exercises | B | M | M | M | M | OBJ-04 |
+| M-11 | Social Media | — | P | S | S | S | OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-12 | Project Website Improvements | — | P | S | P | P | OBJ-01, OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-13 | Frequently Asked Questions | — | P | P | S | P | OBJ-01, OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-14 | QR Codes | — | P | S | S | P | OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-15 | Printed Flyers | — | P | S | P | P | OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-16 | Mailers | — | P | P | — | P | OBJ-03, OBJ-05, OBJ-06 |
+| M-17 | Brochures | — | P | P | P | P | OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-18 | Visitor Center Displays | — | P | S | — | S | OBJ-03, OBJ-05, OBJ-06 |
+| M-19 | Marina Displays | — | P | S | S | S | OBJ-03, OBJ-05, OBJ-06 |
+| M-20 | Interpretive Signage | — | P | P | — | P | OBJ-03, OBJ-05, OBJ-06 |
+| M-21 | County Fairs | B | P | P | — | P | OBJ-03, OBJ-05, OBJ-06 |
+| M-22 | Community Festivals | B | P | S | — | P | OBJ-03, OBJ-05, OBJ-06 |
+| M-23 | Fourth of July Events | B | P | S | — | — | OBJ-03, OBJ-05, OBJ-06 |
+| M-24 | Movie Theater Advertisements | — | P | — | — | — | OBJ-03, OBJ-05 |
+| M-25 | Radio Interviews / Public Service Announcements | — | P | — | — | — | OBJ-03, OBJ-05, OBJ-06 |
+| M-26 | Local News Coverage | — | P | S | — | — | OBJ-03, OBJ-05, OBJ-06 |
+| M-27 | School Outreach | — | P | S | — | — | OBJ-03, OBJ-05, OBJ-06 |
+| M-28 | Presentations to Civic Organizations | — | P | S | S | — | OBJ-02, OBJ-03, OBJ-05, OBJ-06 |
+| M-29 | Church Outreach | — | P | S | — | — | OBJ-03, OBJ-05, OBJ-06 |
+| M-30 | Stakeholder Coordination Meetings | B | P | S | P | P | OBJ-01, OBJ-02, OBJ-04 |
+| M-31 | Relationship Building with Stillwater Watershed Partners | B | P | — | — | P | OBJ-01, OBJ-06 |
+| M-32 | Emergency Management Coordination | B | P | — | P | P | OBJ-02, OBJ-04 |
+| M-33 | Cross-Agency Communication | B | P | S | P | P | OBJ-02, OBJ-04 |
+| M-34 | Preparedness Campaigns | — | P | P | S | P | OBJ-03, OBJ-04 |
+| M-35 | Flood Risk Education Campaigns | — | P | P | S | P | OBJ-03, OBJ-05, OBJ-06 |
+| M-36 | Agency Role Education | — | P | S | P | P | OBJ-02 |
+| P-01 | RCP Performance Tracking | — | M | M | M | M | OBJ-01, OBJ-02, OBJ-03, OBJ-04, OBJ-05, OBJ-06 |
+
+| Alternative | Baseline | Mandatory | Primary | Supporting | Not included |
+|---|---:|---:|---:|---:|---:|
+| A | 9 | 0 | 0 | 0 | 28 |
+| B | 0 | 2 | 35 | 0 | 0 |
+| C | 0 | 2 | 11 | 18 | 6 |
+| D | 0 | 2 | 9 | 9 | 17 |
+| E | 0 | 2 | 21 | 4 | 10 |
+
+### Unresolved formulation decisions
+
+- M-10 is baseline in A and mandatory in B–E; confirm required exercise frequency and guidance.
+- P-01 is excluded in A but mandatory in B–E; clarify whether the narrative's mandatory language applies only to implemented RCP alternatives.
+- Existing baseline activities omitted from an action alternative are not necessarily discontinued; clarify incremental versus ongoing activity accounting.
+- Confirm whether construction communication is delivered through existing selected measures or requires a separately approved measure.
+- Confirm scoring rubric, original scoring rationale and relative resource assumptions. No alternative score or workbook classification has been changed.
+
+Source: measures_&_alternatives_workbook/alternatives.csv; sections/05_plan_formulation_and_evaluation.md; working_plan/03_existing_and_future_without_project.md.
+
