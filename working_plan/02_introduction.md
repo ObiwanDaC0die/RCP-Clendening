@@ -27,15 +27,15 @@ Because stakeholder needs, responsibilities, and levels of technical knowledge d
 
 ## USACE Planning Process
 
-The plan documents existing and future without-project conditions, identifies planning problems and objectives, formulates and evaluates alternatives, and describes the recommended strategy and implementation approach.
+The planning process provides a systematic basis for identifying communication needs and recommending a practical response. Existing and future without-project conditions establish the baseline against which alternatives are evaluated. Problems and opportunities inform planning objectives and constraints. Management measures are then combined into alternatives, evaluated and compared, and a recommended strategy is identified. The selected plan describes implementation, responsibilities, resource requirements and performance monitoring. The process is iterative: stakeholder feedback and new risk information should inform subsequent updates.
 
 ## Risk Communication Planning Area
 
 The Risk Communication Planning Area for Clendening Dam is defined by the stakeholders affected upstream and downstream of the dam, including residents, businesses, local governments, emergency-management organizations, critical-infrastructure operators, and other organizations with responsibilities during flood or dam safety incidents.
 
-Figure 2.1 depicts the predicted inundation area associated with the Clendening Dam breach scenario at Maximum High Pool. The MHP scenario corresponds to the maximum inflow design flood elevation and includes full utilization of available surcharge, flood, conservation, inactive, and dead storage. The figure illustrates potential upstream and downstream impacts during such an event.
+Figure 1.1 depicts the predicted inundation area associated with the Clendening Dam breach scenario at Maximum High Pool. The MHP scenario corresponds to the maximum inflow design flood elevation and includes full utilization of available surcharge, flood, conservation, inactive, and dead storage. The figure illustrates potential upstream and downstream impacts during such an event.
 
-Figure 2.1. Clendening Dam Maximum High Pool Inundation Area
+Figure 1.1. Clendening Dam Maximum High Pool Inundation Area
 
 Source: Clendening Dam Periodic Assessment and Semi-Quantitative Risk Assessment, July 2024. Maximum High Pool breach scenario.
 
