@@ -20,3 +20,6 @@ Complete the Risk Communication Plan for Clendening Dam for formal review. Repos
 - quality_control/: review records
 
 Start with AGENTS.md and COMPLETION_TRACKER.md. Do not add nonpublic project information to an unauthorized environment. Confirm release authorization and approved storage before expanding project content.
+
+## Document production
+Run `python scripts/build_plan.py --format all` locally in an authorized environment. See [build instructions](scripts/README.md). Generated outputs are draft copies.
