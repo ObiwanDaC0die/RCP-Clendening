@@ -231,7 +231,7 @@ Following risk assessment, dams in the U.S. Army Corps of Engineers (USACE) port
 
 The DSAC assignment is informed by incremental risk. Incremental risk is the risk, including likelihood and consequences, to persons and property in the reservoir pool area and downstream floodplain that is attributable to the presence of the dam. Incremental consequences may result from downstream inundation associated with dam breach, component malfunction, or misoperation. Loss of the reservoir pool can also result in significant upstream consequences.
 
-Table 2.1 provides general descriptions of the DSAC classifications.
+Table 2.2 provides general descriptions of the DSAC classifications.
 
 Table 2.2 Dam Safety Action Classifications and General Risk Descriptions
 
