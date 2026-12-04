@@ -1,0 +1,66 @@
+[
+  {
+    "file": "00_front_matter.md",
+    "title": "Front Matter"
+  },
+  {
+    "file": "01_executive_summary.md",
+    "title": "Executive Summary"
+  },
+  {
+    "file": "02_introduction.md",
+    "title": "1. Introduction"
+  },
+  {
+    "file": "03_clendening_dam_risk_context.md",
+    "title": "2. Clendening Dam Risk Context"
+  },
+  {
+    "file": "04_existing_risk_management_and_risk_communication_efforts.md",
+    "title": "3. Existing Risk Management and Risk Communication Efforts"
+  },
+  {
+    "file": "05_plan_formulation_and_evaluation.md",
+    "title": "4. Plan Formulation and Evaluation"
+  },
+  {
+    "file": "06_risk_communication_strategy.md",
+    "title": "5 Risk Communication Strategy"
+  },
+  {
+    "file": "07_implementation_and_performance_management.md",
+    "title": "6 Implementation and Performance Management"
+  },
+  {
+    "file": "08_references.md",
+    "title": "REFERENCES"
+  },
+  {
+    "file": "09_appendix_a_project_description_for_the_national_inventory_of_dams.md",
+    "title": "Appendix A Project Description for the National Inventory of Dams"
+  },
+  {
+    "file": "10_appendix_b_risk_characterization.md",
+    "title": "Appendix B Risk Characterization"
+  },
+  {
+    "file": "11_appendix_c_risk_management_measures_for_the_national_inventory_of_dams.md",
+    "title": "Appendix C Risk Management Measures for the National Inventory of Dams"
+  },
+  {
+    "file": "12_appendix_d_risk_communication_workshop_summary.md",
+    "title": "Appendix D. Risk Communication Workshop Summary"
+  },
+  {
+    "file": "13_appendix_f_risk_communication_measures_catalog_and_implementation_crosswalk.md",
+    "title": "Appendix F. Risk Communication Measures Catalog and Implementation Crosswalk"
+  },
+  {
+    "file": "14_measure_level_alternatives_crosswalk.md",
+    "title": "Measure-Level Alternatives Crosswalk"
+  },
+  {
+    "file": "15_stakeholder_and_target_audience_identification.md",
+    "title": "Stakeholder and Target-Audience Identification"
+  }
+]
