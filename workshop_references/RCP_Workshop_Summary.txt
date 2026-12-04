@@ -1,0 +1,87 @@
+
+Contents
+Executive Summary	1
+1.0 Workshop Purpose and Scope	2
+2.0 Identified Problems, Opportunities, and Constraints (POCs)	2
+2.1 Key Communication Problems	2
+2.2 Identified Constraints	3
+2.3 Identified Opportunities	3
+3.0 Key Stakeholders	4
+4.0 Planning Objectives	4
+5.0 Key Messages and Communication Strategies	5
+5.1 Proposed Key Messages	5
+5.2 Outreach Measures and Alternatives	5
+6.0 Suggested Follow-Up Actions	5
+7.0 Workshop Process Feedback	6
+
+
+
+
+
+
+USACE Risk Communication Workshop Summary
+Project Area: Lower Tuscarawas (Clendening, Tappan, and Piedmont Dams)
+Date: July 29, 2026
+Participants:
+NameTitle OrgJared ThomasLead PlannerPMD-FJean SiedelOperations ManagerMURKC HoardMechanical Engineer PMD-FLarry HerringtonMaintenanceCLBRobert HawkFacility ManagerMURRoger RoyDS Team LeadECG-DStephen KeeseyMaintenanceTAL/PEMTom PoormanMaintenanceCLBZach MillerMaintenanceTALExecutive Summary
+A 4-hour Risk Communication Workshop was conducted to develop a targeted communication plan for the Clendening, Tappan, and Piedmont Dam projects. The session brought together operations staff, maintenance personnel, planners, and safety representatives to identify key communication challenges and opportunities. The primary findings revealed a significant gap between public perception and operational realities. Key issues include ongoing dissatisfaction from downstream farmers regarding water-control operations, widespread public misunderstanding of the dams' flood control capabilities, and a prevalent view of the lakes as recreational amenities rather than critical infrastructure.
+Further findings indicate that while emergency management agencies have dam-specific plans, concerns about coordination, staff turnover, and institutional memory persist. The general public has limited awareness of dam failure risks and corresponding safety actions. Upcoming rehabilitation at Clendening Dam requires proactive communication to prevent public concern. Finally, the workshop highlighted that operations staff are already engaged in significant informal risk communication, but these efforts lack consistent documentation and support from official messaging materials. The resulting plan will aim to bridge these gaps through targeted, clear, and consistent messaging.
+1.0 Workshop Purpose and Scope
+This workshop served as an abbreviated, discussion-based planning session to support the development of a risk communication plan focused primarily on Clendening Dam, with provisions to include Tappan and Piedmont Lakes where feasible. The goal was to gather practical knowledge from team members to identify and define:
+* Problems, opportunities, and constraints
+* Key stakeholders
+* Planning objectives and key messages
+* Potential communication measures and alternatives
+* Existing communication practices
+2.0 Identified Problems, Opportunities, and Constraints (POCs)
+Participants identified significant communication problems rooted in public misconceptions, as well as operational constraints and opportunities for improved outreach.
+2.1 Key Communication Problems
+* Conflict with Downstream Farmers: A group of farmers (Stillwater Watershed Partners) frequently expresses dissatisfaction with water releases from Clendening Dam, citing impacts on spring planting, erosion, and logjams. While the group is informed, their disagreement stems from a desire for the Corps to operate outside the approved water-control manual, which is not legally possible.
+* Public Confusion Over Agency Roles: Residents often do not distinguish between the U.S. Army Corps of Engineers (USACE), the Muskingum Watershed Conservancy District (MWCD), and the Ohio Department of Natural Resources (ODNR), leading to misdirected inquiries about recreation, land management, and dam operations.
+* Misunderstanding of Flood Sources and Corps Authority: The public frequently attributes all local flooding to the dams, overlooking the significant impact of local rainfall and uncontrolled tributaries. Staff receive numerous calls requesting assistance for issues on private property or on streams outside the Corps' jurisdiction.
+* Low Awareness of Dam Failure Risk: Participants agreed the general public is largely unaware that a dam could fail, what actions to take in an emergency, or whether they reside in an inundation zone. This complacency is compounded by a loss of community memory regarding historical flood events.
+* Recreation vs. Flood-Risk Management Perception: Many residents and stakeholders view the lakes primarily as recreational resources for boating, fishing, and camping, not understanding that their primary purpose is flood-risk management. This creates conflicting expectations regarding lake levels and water releases.
+* Impending Construction at Clendening Dam: Upcoming gate replacement and outlet-tunnel rehabilitation work at Clendening may cause public alarm if not preceded by clear communication explaining the purpose and necessity of the activities.
+2.2 Identified Constraints
+* Legal and Operational: The dams must be operated according to their approved water-control manuals; staff cannot deviate for individual requests or perform work on private property.
+* Staffing and Budget: Operations teams are extremely limited, with some projects having no permanent staff. A communication plan must be realistic and not create unfunded mandates for new outreach duties.
+* Communication Policy: Official social media use is restricted and requires approvals, limiting the ability to engage in flexible, real-time public messaging.
+* Physical and Technological: Poor cellular service at Clendening and the potential for road flooding can isolate project personnel, affecting emergency response and communication.
+2.3 Identified Opportunities
+* Proactive Messaging: Develop clear materials explaining the difference between controlled and uncontrolled flooding and demonstrating the dams' flood-reduction benefits.
+* Interagency Coordination: Partner with MWCD and ODNR on a shared messaging campaign to clarify agency roles and responsibilities.
+* Emergency Preparedness: Improve coordination with county Emergency Management Agencies (EMAs), verify local evacuation plans, and use tabletop exercises to train new personnel.
+* Leverage Existing Outreach: Integrate dam safety and flood-risk awareness messaging into existing outreach activities, such as county fairs and festivals where staff are already present.
+* Support Informal Communication: Equip operations staff, who are trusted community members, with official talking points, fact sheets, and FAQs to support their informal interactions.
+* Pre-Construction Communication: Prepare and disseminate information about the upcoming Clendening construction before work begins to manage public perception and prevent rumors.
+3.0 Key Stakeholders
+The workshop identified a broad range of stakeholders at the federal, state, local, and community levels.
+* Federal: U.S. Army Corps of Engineers (USACE), U.S. Environmental Protection Agency (EPA), U.S. Fish & Wildlife Service
+* State: Ohio EMA, Ohio DOT, Ohio DNR, Muskingum Watershed Conservancy District (MWCD)
+* Local Government: County EMAs (Harrison, Tuscarawas, Coshocton), Sheriff’s Offices, Township Trustees, Volunteer Fire Departments, EMS
+* Community and Interest Groups: Stillwater Watershed Partners, YMCA/Boy Scout/4-H Camps, boating clubs, marinas, churches, Red Cross
+* Vulnerable Populations: Hospitals, nursing homes, downstream communities, and rural residents with potential access issues (e.g., Piedmont Lake).
+4.0 Planning Objectives
+Based on the identified issues, the group formulated six primary planning objectives:
+1. Improve relationships with Stillwater Watershed Partners.
+2. Increase public understanding of the distinct responsibilities of USACE, MWCD, and Ohio DNR.
+3. Increase dam safety and flood-risk awareness among the general public.
+4. Improve coordination with local emergency management agencies.
+5. Increase public awareness of the flood-control benefits provided by the dams.
+6. Improve public understanding of which streams the dams influence versus those controlled by local rainfall.
+5.0 Key Messages and Communication Strategies
+5.1 Proposed Key Messages
+* The dams are operated for flood-risk management first; recreation is a secondary benefit.
+* Flood-control operations follow the legally binding Water Control Manual.
+* Flooding can and does occur from heavy rain and runoff in streams that the dams do not control.
+* USACE operates the dams, MWCD manages recreation, and ODNR has separate responsibilities.
+* Prepare for emergencies before they happen by having a family plan.
+5.2 Outreach Measures and Alternatives
+Participants brainstormed a wide range of outreach measures, including leveraging existing channels (fairs, websites, social media) and new public engagement efforts (open houses, dam tours, targeted meetings). These were grouped into potential communication strategies, with a "Balanced Alternative" emerging as the most feasible. This approach emphasizes low-cost, high-impact activities such as enhancing materials for county fairs, improving website content with FAQs and simplified language, and focusing on direct engagement with partner agencies.
+6.0 Suggested Follow-Up Actions
+ActionLikely Lead/PartnerContact Water Management regarding analyses of farmer-requested operational changes.Planning / Water ManagementVerify dam-specific plans with Tuscarawas and Harrison County EMAs.Dam Safety / OperationsDevelop shared messaging to clarify agency roles.Corps / MWCD / ODNRPrepare dam-safety materials for county fairs.Planning / Public Affairs / OperationsCreate talking points and FAQs for operations personnel.Planning / Public AffairsDevelop public messaging for the Clendening gate and outlet-tunnel rehabilitation.Project Team / Public AffairsClarify social-media approval requirements.Public AffairsEstablish a process for preserving lessons from tabletop exercises.Dam Safety / EMAs7.0 Workshop Process Feedback
+Participants provided positive feedback on the workshop format, noting that its conversational, collaborative, and problem-first approach was more effective than previous template-driven exercises. The in-person, small-group setting was praised for encouraging open discussion and generating project-specific, actionable ideas. 
+MeasurePurpose  Public Meetings  Open forums to educate residents, answer questions, and gather feedback.  Open Houses  Invite the public to visit project facilities and interact with staff.  Dam Tours  Demonstrate how the dam operates and explain flood risk management.  Tabletop Exercises  Practice emergency coordination and communication among agencies.  Social Media  Provide regular educational posts, preparedness information, and updates.  Project Website Improvements  Make project information easier to find and understand.  Frequently Asked Questions (FAQ)  Address common misconceptions before they become problems.  QR Codes  Quickly connect people to online resources from signs, brochures, or displays.  Printed Flyers  Distribute simple educational material at community locations.  Mailers  Deliver project information directly to households in affected areas.  Brochures  Provide concise explanations of project purpose, flood risk, and contacts.  Visitor Center Displays  Educate visitors through permanent informational exhibits.  Marina Displays  Reach lake users where they recreate.  Interpretive Signage  Explain project features and flood control benefits on-site.  County Fairs  Meet residents face-to-face in an informal setting.  Community Festivals  Increase outreach through local events.  Fourth of July Events  Engage large audiences during community celebrations.  Movie Theater Advertisements  Reach a broad audience with short educational messages.  Radio Interviews/Public Service Announcements  Deliver preparedness messages to rural audiences.  Local News Coverage  Increase awareness through newspapers and television.  School Outreach  Teach students about flood risk, dams, and preparedness.  Presentations to Civic Organizations  Build understanding among influential community groups.  Church Outreach  Use trusted community networks to share preparedness information.  Stakeholder Coordination Meetings  Improve relationships and maintain communication with partner organizations.  Relationship Building with Stillwater W. Partners  Improve trust and collaboration through regular engagement.  Emergency Management Coordination  Ensure consistent messaging before and during flood events.  Cross-Agency Communication  Clarify responsibilities between USACE, MWCD, ODNR, and others.  Preparedness Campaigns  Encourage residents to prepare before flooding occurs.  Flood Risk Education Campaigns  Increase understanding of how flooding occurs and how dams reduce risk.  Agency Role Education  Clearly explain who owns, operates, and manages different project functions.  Tributary Flooding Education  Explain why flooding can occur even when dam gates remain closed.  Dam Safety Awareness Campaign  Increase understanding of dam purpose, operation, and safety.  Flood Benefit Messaging  Demonstrate the economic and public safety value of flood risk management projects.  Community Partnerships  Work with trusted local organizations to expand message reach.  Volunteer Event Participation  Increase Corps visibility by attending local community activities.  Contact Lists & Comm. Networks  Maintain accurate stakeholder contact information for rapid coordination.
+CategoryExamples  Digital Outreach  Website improvements, social media, QR codes, online FAQs  Face-to-Face Engagement  Public meetings, open houses, dam tours, stakeholder meetings, fairs, festivals  Traditional Media  Radio, newspapers, TV, movie theater ads, mailers, brochures  Partnership Building  EMAs, MWCD, ODNR, Stillwater Watershed Partners, community organizations  Education & Preparedness  Dam safety, flood benefits, tributary flooding, emergency preparedness, school outreach
+
+
