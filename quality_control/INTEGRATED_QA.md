@@ -19,7 +19,7 @@
 | QC-06 | Figures and appendices | Approved figure assets, original appendix boundaries, missing Appendix E, Appendix F subsection gaps |
 | QC-07 | Legacy fact sheet | See LEGACY_FACT_SHEET_REVIEW.md; resolve historical data and placeholders |
 | QC-08 | Document control | Confirm release/storage authorization independently; owner confirmation recorded |
-| QC-09 | Word integration | Preserve approved styles, figures, tables and tracked changes; verify all numbering and references after integration |
+| QC-09 | Word/PDF production | Generate from validated authoritative modular Markdown; preserve approved styles, figures and tables; verify numbering and references; reconcile reviewer edits back into Markdown |
 | QC-10 | Formal review | Obtain appropriate technical and planning review; no approval inferred |
 
-This is a preliminary consistency review of readable repository files, not a technical certification. Consolidated draft is a snapshot; regenerate after chapter edits. Original Word and workbook unchanged.
+This is a preliminary consistency review of readable repository files, not a technical certification. The modular working_plan Markdown is authoritative by owner decision (2026-12-04). Consolidated draft is a snapshot; regenerate after chapter edits. Original Word and workbook unchanged.
