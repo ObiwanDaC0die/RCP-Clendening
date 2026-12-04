@@ -1,0 +1,3 @@
+# Appendix B Risk Characterization
+
+Dams do not eliminate all risk of flooding. USACE works to address all types of flood risk associated with the dam. Dams have limited capacity to store water. Water may be released through the dam to manage water levels up or downstream or to relieve pressure on the dam to maintain its structural integrity. Severe weather events that bring inconsistent or larger amounts of water into the system can also lead to dam releases or in some cases overwhelm and lead to issues occurring at a dam. More detail related to this specific dam will be added at a future time.
