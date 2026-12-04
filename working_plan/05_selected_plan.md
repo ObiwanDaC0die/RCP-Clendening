@@ -245,3 +245,21 @@ The following messages provide the foundation for public-facing and partner-faci
 - USACE operates Clendening Dam within its authorized responsibilities and approved operating requirements.
 - State and local partners support emergency planning, public safety, transportation, evacuation, and other community functions.
 - Residents, businesses, and organizations are responsible for understanding their local flood risk, maintaining preparedness plans, and following directions from local emergency officials.
+
+
+## Workshop follow-up and implementation controls
+
+The workshop report (Suggested Follow-Up Actions) identifies the following candidate implementation actions. These are proposed refinements of selected measures, not additional approved measures or funding commitments.
+
+| Follow-up | Existing measure linkage | Confirmation needed |
+|---|---|---|
+| Obtain approved analysis of agricultural operational requests | M-01, M-31 | Water Management analysis and release |
+| Verify local dam-specific emergency plans, evacuation planning and vulnerable-facility coordination | M-10, M-32, M-34 | EMA and Dam Safety concurrence |
+| Coordinate agency-role messages | M-33, M-36 | Partner review |
+| Prepare fair materials and staff talking points, FAQs and referrals | M-13, M-15, M-21, M-36 | Technical and PAO clearance |
+| Prepare construction communication | M-12, M-13, M-30 | Project schedule, approved scope and messaging |
+| Clarify social-media approval requirements | M-11 | PAO process |
+| Document existing informal outreach | P-01, M-05 | Feasible recordkeeping |
+| Preserve exercise lessons and orient new personnel | M-10, M-32, P-01 | Exercise follow-up responsibilities |
+
+Consistent with communication workbook slides 61 and 65–69, maintain a controlled implementation log with responsible contact, due date or recurrence, status and notes. Evaluate during implementation and at phase completion; record the metric, collection method, timing and responsible office for each objective. Use approved existing records and partner feedback where feasible; establish baseline and targets with the PDT before claiming outcome achievement. Review findings and adjust activities through the applicable approval process.
