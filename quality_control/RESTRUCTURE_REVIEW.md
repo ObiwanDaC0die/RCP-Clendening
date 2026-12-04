@@ -8,5 +8,5 @@ Authorization confirmed by owner in conversation. Preliminary Beech Fork heading
 - Validate alternative scoring and mandatory versus baseline measures.
 - Reconcile budget, scope, office responsibilities and schedule.
 - Correct legacy section, table, figure and appendix references; remove duplication.
-- Appendices remain in original sections directory pending reconciliation.
-- Revise executive summary last; integrate accepted changes into Word and obtain formal review.
+- Authoritative working appendices are in working_plan/appendices/; historical copies remain in sections/ pending reconciliation.
+- Revise executive summary last; apply accepted changes to authoritative working_plan Markdown, regenerate the consolidated snapshot, produce Word/PDF deliverables and obtain formal review.
