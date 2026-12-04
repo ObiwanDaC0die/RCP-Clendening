@@ -1,0 +1,3 @@
+# Legacy fact sheet review
+
+The original executive summary contains an embedded historical fact sheet, preserved unchanged in sections/01_executive_summary.md. It is excluded from the revised executive summary pending technical and release review. It references a 2014 assessment while the current narrative references 2024; consequence estimates differ and may represent different scenarios or vintages. It also contains duplicated map disclaimers, placeholder dam names, historical benefits and contact details. Confirm approved current fact sheet, scenario definitions, source dates, datum wording and contact information before reuse. Do not silently reconcile numerical differences or treat historical values as current.
