@@ -7,13 +7,7 @@
 - U.S. Army Corps of Engineers, Huntington District. Joint Tabletop Exercise for Tappan, Clendening, and Piedmont Dams. 3 November 2022. Insert the approved exercise-report title and document identifier.
 - U.S. Army Corps of Engineers, Huntington District. USACE Risk Communication Workshop, Lower Tuscarawas Project Area: Clendening, Tappan, and Piedmont Dams. 29 July 2026.
 - U.S. Army Corps of Engineers, Huntington District. Lower Tuscarawas Projects Risk Communication Plan: Main Planning Report Narrative—Alternatives. Insert approved final document date and title.
-- U.S. Army Corps of Engineers, Huntington District. RCP Clendening Measures Alternatives Workbook. [Insert approved workbook date or version number.]
+- U.S. Army Corps of Engineers, Huntington District. RCP Clendening Measures Alternatives Workbook. November 2026 (repository filename; confirm approved version).
 
-|   |   |   |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+- U.S. Army Corps of Engineers, Huntington District. Beech Fork Dam Risk Communication Plan. Reference for structure only; confirm publication date.
+- U.S. Army Corps of Engineers. EC 1110-2-6074. Verify current title, date and applicability.
