@@ -6,13 +6,62 @@ The recommended alternative is the Balanced Effort Strategy, subject to review a
 
 The FY2028–FY2032 budget export identifies estimated labor costs of $176,700 for 1,178 hours at $150 per hour. Travel and materials costs are not populated; this is not a comprehensive cost estimate or approved funding commitment.
 
-> Review task: develop measure-level scope and reconcile the action matrix and fiscal-year schedule.
+### Five-year labor budget
 
-## Baseline Risk Communication Requirements
+| Office | FY28 hours | FY29 hours | FY30 hours | FY31 hours | FY32 hours | Total hours | Total labor cost |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ECD-D | 180 | 21 | 21 | 21 | 30 | 273 | $40,950 |
+| PMD-F | 144 | 98 | 96 | 96 | 96 | 530 | $79,500 |
+| OR | 90 | 44 | 44 | 44 | 51 | 273 | $40,950 |
+| ECG-W | 41 | 1 | 1 | 1 | 1 | 45 | $6,750 |
+| PAO | 9 | 5 | 5 | 5 | 5 | 29 | $4,350 |
+| EM | 16 | 3 | 3 | 3 | 3 | 28 | $4,200 |
+| Total hours | 480 | 172 | 170 | 170 | 186 | 1,178 | $176,700 |
+| Annual labor cost | $72,000 | $25,800 | $25,500 | $25,500 | $27,900 | — | $176,700 |
 
-The following baseline measures should be maintained regardless of the additional communication products or outreach activities selected for implementation. These measures support continued coordination with emergency-management partners, reinforce stakeholder understanding of dam safety risk, and provide a foundation for tracking and improving communication effectiveness.
+Source: budget_by_fy.csv. Totals recalculated from office rows; the source total-hours cell displays zero. Travel and production costs are unpopulated. No measure-level allocations are available in the export. FY28 is the first budget year, not a confirmed approval date; align relative phases to fiscal years after approval and funding confirmation.
 
-Baseline risk communication measures include:
+### Selected measure scope and proposed action matrix
+
+Table 4.1 covers all 27 selected measures. M = mandatory/program baseline, P = primary, S = supporting. Lead and supporting offices, deliverables, phase assignments and indicators are proposed for review, not approved commitments. Office codes follow the budget export; ECG-W is Water Resources Section (confirm Water Management coordination). Phases refer to the relative schedule below. Supporting measures are conditional on feasibility and partner agreement. No measure-level costs or fixed numeric targets are assigned pending office confirmation.
+
+| ID | Status | Objective links | Proposed lead | Supporting offices/partners | Audience | Scope/deliverable | Phase | Indicator |
+|---|---|---|---|---|---|---|---|---|
+| M-01 | P | OBJ-01, OBJ-06 | ECG-W | OR, PMD-F | Agricultural stakeholders, residents | Approved tributary and operations explainer | 1–2 | Product approved; recurring questions logged |
+| M-02 | P | OBJ-03, OBJ-05 | ECD-D | OR, PAO | Residents, visitors | Approved dam safety awareness materials | 1–2 | Materials released; outreach reach |
+| M-03 | P | OBJ-05, OBJ-06 | PMD-F | ECD-D, ECG-W, OR | Residents, visitors | Flood benefit and residual-risk messaging | 1–2 | Approved messaging used |
+| M-04 | S | OBJ-01, OBJ-02, OBJ-04 | PMD-F | OR, partners | Community organizations | Identify mutually agreed outreach opportunities | 2–3 | Partnership activities documented |
+| M-05 | P | OBJ-03, OBJ-05 | OR | PMD-F | Event participants | Integrate approved risk materials into existing volunteer events | 2–3 | Events and contacts logged |
+| M-06 | P | OBJ-01, OBJ-02, OBJ-04 | PMD-F | EM, OR | Priority stakeholders | Maintain authorized contact and referral network | 1–3 | Contact records reviewed |
+| M-10 | M | OBJ-04 | ECD-D | EM, OR, partners | Emergency partners | Conduct required exercises and track follow-up | Policy-driven | Exercise and corrective-action records |
+| M-11 | S | OBJ-02, OBJ-03, OBJ-05, OBJ-06 | PAO | OR, ECD-D | Public | Coordinate approved social content as needed | 2–3 | Approved posts and available analytics |
+| M-12 | P | OBJ-01, OBJ-02, OBJ-03, OBJ-05, OBJ-06 | PAO | PMD-F, ECD-D, ECG-W | Public | Update official web information | 1–2 | Pages approved and maintained |
+| M-13 | P | OBJ-01, OBJ-02, OBJ-03, OBJ-05, OBJ-06 | PMD-F | ECD-D, ECG-W, OR, PAO | Public, field staff | Develop and maintain approved FAQs | 1–3 | FAQs approved; revisions logged |
+| M-14 | P | OBJ-02, OBJ-03, OBJ-05, OBJ-06 | OR | PAO, PMD-F | Visitors, residents | Link printed materials to approved web content | 2–3 | Links tested; analytics if available |
+| M-15 | P | OBJ-02, OBJ-03, OBJ-05, OBJ-06 | PMD-F | OR, PAO, ECD-D | Residents, visitors | Prepare approved printable flyers | 1–2 | Flyers approved and distributed |
+| M-16 | P | OBJ-03, OBJ-05, OBJ-06 | PMD-F | PAO, OR | Affected households and businesses | Develop targeted mailer subject to distribution approval | 2 | Distribution documented if approved |
+| M-17 | P | OBJ-02, OBJ-03, OBJ-05, OBJ-06 | PMD-F | OR, PAO, ECD-D | Residents, visitors | Develop or adapt approved brochures | 1–2 | Brochures approved and distributed |
+| M-18 | S | OBJ-03, OBJ-05, OBJ-06 | OR | PAO, ECD-D | Visitor center users | Adapt displays where feasible | 2–3 | Displays installed or updated |
+| M-19 | S | OBJ-03, OBJ-05, OBJ-06 | OR | PAO, partners | Marina users | Coordinate approved displays with operators | 2–3 | Partner agreement and display status |
+| M-20 | P | OBJ-03, OBJ-05, OBJ-06 | OR | ECD-D, PAO | Visitors | Assess and update interpretive signage | 2–3 | Signs approved and installed |
+| M-21 | P | OBJ-03, OBJ-05, OBJ-06 | OR | PMD-F, PAO | County fair attendees | Integrate risk messaging into existing fair outreach | 2–3 | Events and materials logged |
+| M-22 | P | OBJ-03, OBJ-05, OBJ-06 | OR | PMD-F, PAO | Festival attendees | Integrate risk messaging into existing festival outreach | 2–3 | Events and materials logged |
+| M-30 | P | OBJ-01, OBJ-02, OBJ-04 | PMD-F | OR, EM, ECD-D | Priority stakeholders | Conduct targeted coordination meetings | 2–3 | Meetings and follow-up actions logged |
+| M-31 | P | OBJ-01, OBJ-06 | PMD-F | ECG-W, OR | Stillwater watershed partners | Maintain two-way dialogue on operational concerns | 2–3 | Concerns and responses documented |
+| M-32 | P | OBJ-02, OBJ-04 | EM | ECD-D, OR | Emergency managers and responders | Maintain coordination and continuity processes | 1–3 | Contacts and follow-up actions reviewed |
+| M-33 | P | OBJ-02, OBJ-04 | PMD-F | OR, EM, PAO, partners | Partner agencies | Coordinate consistent messages and referrals | 1–3 | Agreed materials and referrals documented |
+| M-34 | P | OBJ-03, OBJ-04 | EM | ECD-D, PMD-F, PAO | Residents, emergency partners | Develop approved preparedness messaging | 1–3 | Products and outreach documented |
+| M-35 | P | OBJ-03, OBJ-05, OBJ-06 | PMD-F | ECD-D, ECG-W, OR, PAO | Residents, visitors | Integrate flood risk education into outreach | 1–3 | Education activities and questions logged |
+| M-36 | P | OBJ-02 | PMD-F | OR, PAO, partners | Public, partner agencies | Develop coordinated agency-role guidance | 1–3 | Guidance reviewed and distributed |
+| P-01 | M | OBJ-01, OBJ-02, OBJ-03, OBJ-04, OBJ-05, OBJ-06 | PMD-F | All participating offices | Internal implementation team | Maintain activity and outcome evidence register | 1–3 | Annual review and corrective actions documented |
+
+Construction communication may be accommodated through approved web, FAQ, print and coordination measures; confirm scope and resource needs before implementation. Public meetings, open houses and dam tours are not selected measures and would require separate justification and approval if added.
+
+## Mandatory measures and selected-plan enabling activities
+
+The workbook identifies M-10 and P-01 as mandatory/program baseline measures for the selected plan. The following activities support those measures and other selected measures; they are not all independently mandatory. The applicability of P-01 to No Action remains unresolved. These measures support continued coordination with emergency-management partners, reinforce stakeholder understanding of dam safety risk, and provide a foundation for tracking and improving communication effectiveness.
+
+Proposed implementation activities include:
 
 - Conduct recurring dam safety tabletop exercises with state and county Emergency Management Agencies, local responders, and other appropriate partners at the frequency required by current USACE policy and project-specific emergency exercise requirements.
 - Document exercise results, lessons learned, corrective actions, and communication-related observations.
@@ -28,7 +77,7 @@ Baseline risk communication measures include:
 
 Successful implementation of the RCP requires coordination among USACE offices and external partners. Specific roles and responsibilities should be confirmed through appropriate Huntington District processes.
 
-Table 5.1. Risk Communication Roles and Responsibilities
+Table 4.2. Risk Communication Roles and Responsibilities
 
 | Organization or Office | Primary Role |
 | --- | --- |
@@ -80,7 +129,7 @@ As staffing and resources permit, additional activities may include:
 
 - Expand outreach at existing community events.
 - Conduct additional targeted briefings or meetings where stakeholder needs or communication gaps have been identified.
-- Develop public meetings, open houses, dam tours, or similar activities when justified by a specific communication need and supported by available resources.
+- Consider additional activities outside the selected measure set only through documented scope review and approval.
 - Prepare and release approved construction communication products before major visible dam safety work begins.
 - Conduct recurring tabletop exercises and document follow-up procedures, corrective actions, and lessons learned.
 - Update communication products and approaches based on stakeholder feedback, exercise observations, changing project conditions, and updated risk information.
@@ -114,6 +163,19 @@ Qualitative performance measures may include:
 - Observed improvement in agency-role clarity, understanding of dam operations, awareness of residual risk, and preparedness among priority audiences.
 - Updates made to communication products in response to stakeholder feedback, risk assessment changes, EAP revisions, construction activities, or exercise findings.
 
+### Objective-level performance framework
+
+| Objective | Output evidence | Proposed outcome evidence |
+|---|---|---|
+| OBJ-01 | Agricultural coordination records | Recurring concerns addressed or referred; unresolved issues tracked |
+| OBJ-02 | Approved agency-role products | Documented referral clarity and partner feedback |
+| OBJ-03 | Preparedness materials and outreach | Available feedback on understanding of alerts and protective actions |
+| OBJ-04 | Exercises and contact reviews | Corrective-action closure and continuity observations |
+| OBJ-05 | Flood benefit messaging | Available feedback on understanding of benefits and residual risk |
+| OBJ-06 | Operational explainers and FAQs | Recurring operational questions and documented clarification needs |
+
+P-01 should consolidate existing activity records, available approved feedback and exercise findings annually. Establish baseline values and targets after responsible offices confirm feasible collection methods. Outputs do not establish improved understanding on their own. Any new public information collection requires applicable review and authorization; do not assume surveys are authorized. Track only necessary information in approved systems.
+
 ### Plan Review and Update Cycle
 
 The RCP should be reviewed at least every five years and updated when significant changes occur, including:
@@ -138,7 +200,7 @@ Implementation of the Balanced Effort Strategy is based on the following assumpt
 - Not all stakeholders will participate in outreach activities or change their understanding or behavior as a result of communication efforts. The RCP should therefore use recurring, repeatable, and varied communication methods to maintain awareness over time.
 - Staffing shortages, vacancies, competing operational requirements, or reduced resources may delay implementation of some measures. Priority should be given to measures that directly support life safety, emergency preparedness, stakeholder coordination, and accurate public understanding of residual risk.
 
-The Risk Communication Action Matrix in Section 5.6 provides the proposed implementation structure for carrying out the selected Balanced Effort Strategy within these assumptions and limitations.
+The proposed Risk Communication Action Matrix in Table 4.1 provides the proposed implementation structure for carrying out the selected Balanced Effort Strategy within these assumptions and limitations.
 
 
 ## Key Messages
