@@ -8,6 +8,8 @@ The FY2028–FY2032 budget export identifies estimated labor costs of $176,700 f
 
 ### Five-year labor budget
 
+Table 4.1. Estimated labor requirements by fiscal year
+
 | Office | FY28 hours | FY29 hours | FY30 hours | FY31 hours | FY32 hours | Total hours | Total labor cost |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | ECD-D | 180 | 21 | 21 | 21 | 30 | 273 | $40,950 |
@@ -23,7 +25,7 @@ Source: budget_by_fy.csv. Totals recalculated from office rows; the source total
 
 ### Selected measure scope and proposed action matrix
 
-Table 4.1 covers all 27 selected measures. M = mandatory/program baseline, P = primary, S = supporting. Lead and supporting offices, deliverables, phase assignments and indicators are proposed for review, not approved commitments. Office codes follow the budget export; ECG-W is Water Resources Section (confirm Water Management coordination). Phases refer to the relative schedule below. Supporting measures are conditional on feasibility and partner agreement. No measure-level costs or fixed numeric targets are assigned pending office confirmation.
+Table 4.2 covers all 27 selected measures. M = mandatory/program baseline, P = primary, S = supporting. Lead and supporting offices, deliverables, phase assignments and indicators are proposed for review, not approved commitments. Office codes follow the budget export; ECG-W is Water Resources Section (confirm Water Management coordination). Phases refer to the relative schedule below. Supporting measures are conditional on feasibility and partner agreement. No measure-level costs or fixed numeric targets are assigned pending office confirmation.
 
 | ID | Status | Objective links | Proposed lead | Supporting offices/partners | Audience | Scope/deliverable | Phase | Indicator |
 |---|---|---|---|---|---|---|---|---|
@@ -77,7 +79,7 @@ Proposed implementation activities include:
 
 Successful implementation of the RCP requires coordination among USACE offices and external partners. Specific roles and responsibilities should be confirmed through appropriate Huntington District processes.
 
-Table 4.2. Risk Communication Roles and Responsibilities
+Table 4.3. Risk Communication Roles and Responsibilities
 
 | Organization or Office | Primary Role |
 | --- | --- |
@@ -200,7 +202,7 @@ Implementation of the Balanced Effort Strategy is based on the following assumpt
 - Not all stakeholders will participate in outreach activities or change their understanding or behavior as a result of communication efforts. The RCP should therefore use recurring, repeatable, and varied communication methods to maintain awareness over time.
 - Staffing shortages, vacancies, competing operational requirements, or reduced resources may delay implementation of some measures. Priority should be given to measures that directly support life safety, emergency preparedness, stakeholder coordination, and accurate public understanding of residual risk.
 
-The proposed Risk Communication Action Matrix in Table 4.1 provides the proposed implementation structure for carrying out the selected Balanced Effort Strategy within these assumptions and limitations.
+The proposed Risk Communication Action Matrix in Table 4.2 provides the proposed implementation structure for carrying out the selected Balanced Effort Strategy within these assumptions and limitations.
 
 
 ## Key Messages
