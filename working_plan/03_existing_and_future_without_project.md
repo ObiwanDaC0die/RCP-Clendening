@@ -84,7 +84,7 @@ Key communication gaps include:
 
 ## Future Without Project Conditions
 
-The proposed baseline assumes continuation of existing activities without additional structured RCP measures. Confirm frequency and coverage against project records.
+Under the future without-project condition, existing outreach and emergency coordination are assumed to continue without the additional structured measures proposed in this RCP. The alternatives workbook identifies existing event participation, tabletop exercises, stakeholder meetings, watershed relationships, emergency coordination and cross-agency communication as baseline activities. Without standardized materials and recurring performance review, communication would likely remain dependent on individual staff interactions. These are planning assumptions, not measured forecasts; baseline frequency, staffing and audience coverage require confirmation.
 
 ## Problems, Opportunities, Objectives and Constraints
 
@@ -156,6 +156,38 @@ Communications during severe weather or flood conditions may be limited by unrel
 Social-media, web, media, construction, and other public-facing communications must comply with applicable Huntington District and Public Affairs review and approval processes. Risk communication measures should rely on approved communication channels and should not assume that field personnel can independently issue real-time public information.
 
 
+### Planning problems and opportunities
+
+The following proposed identifiers summarize workshop observations and existing draft findings. They do not establish measured prevalence or independently verified stakeholder views.
+
+| Problem | Opportunity | Objective |
+|---|---|---|
+| PR-01: Agricultural concerns and operational disagreements | OP-01: Build on existing watershed relationships and operational information | OBJ-01 |
+| PR-02: Agency-role confusion | OP-02: Coordinate referral information and partner messaging | OBJ-02 |
+| PR-03: Limited awareness of residual risk and preparedness | OP-03: Use existing events and approved educational materials | OBJ-03 |
+| PR-04: Potential loss of emergency planning knowledge | OP-04: Recurring exercises and contact updates | OBJ-04 |
+| PR-05: Limited recognition of flood management benefits | OP-05: Integrate benefit and residual-risk messaging into outreach | OBJ-05 |
+| PR-06: Misunderstanding of hydrology and operations | OP-06: Plain-language explanations and official information links | OBJ-06 |
+| PR-07: Potential construction-related misinformation | OP-07: Coordinate approved pre-construction messaging | OBJ-02, OBJ-05, OBJ-06 |
+| PR-08: Fragmented informal communication | OP-08: Standardize staff resources and referral guidance | OBJ-01–OBJ-06 |
+
+### Planning objectives
+
+The Clendening Dam Risk Communication Plan is intended to achieve the following objectives:
+
+- **OBJ-01:** Improve operational understanding and working relationships with downstream agricultural stakeholders. Improve communication with downstream agricultural stakeholders by providing clear, consistent, and technically accurate information regarding reservoir operations, applicable Water Control Manual requirements, available water-level and release data, hydrologic conditions, and the limits of USACE authority.
+- **OBJ-02:** Clarify agency roles and responsibilities. Improve public understanding of the respective roles of USACE, the Muskingum Watershed Conservancy District, the Ohio Department of Natural Resources, county Emergency Management Agencies, local governments, and other partner organizations.
+- **OBJ-03:** Increase dam safety awareness and household preparedness. Increase awareness of residual dam safety risk, breach and non-breach flood risk, inundation consequences, emergency notifications, evacuation actions, and household preparedness measures among downstream communities and other affected stakeholders.
+- **OBJ-04:** Strengthen Emergency Management Agency and local responder coordination. Improve coordination with county Emergency Management Agencies, local governments, first responders, critical-infrastructure operators, and other emergency partners. Establish repeatable processes that preserve dam-specific knowledge, emergency procedures, and exercise lessons learned during personnel turnover.
+- **OBJ-05:** Increase understanding of flood-risk-management benefits and residual risk. Improve stakeholder understanding that Clendening Dam provides flood-risk-management benefits but cannot eliminate all flooding. Communications should explain the benefits provided by the dam while acknowledging the residual flood risks associated with major storms, local rainfall, uncontrolled tributaries, and potential dam safety incidents.
+- **OBJ-06:** Improve hydrologic literacy and understanding of dam operations. Improve public understanding of the waterways and areas influenced by Clendening Dam operations, the effect of local rainfall and uncontrolled tributaries, and the reasons reservoir levels and releases may change during flood events.
+
+Implementation measures should support these objectives using sustainable, risk-informed methods that are compatible with available staffing, funding, operational requirements, and Public Affairs processes.
+
+### Planning constraints
+
+Implementation must remain consistent with approved operating authorities, applicable policy, public information release requirements, available staffing and funding, and technical accuracy. Communication cannot independently change reservoir operating rules or replace emergency management responsibilities. Proposed measures must be reviewed for feasibility and accessibility.
+
 ## Stakeholder and Target Audience Identification
 
 Risk communication activities should be tailored to the needs, responsibilities, and level of familiarity of each stakeholder group. Stakeholders may have different information needs depending on their geographic location, emergency responsibilities, exposure to flooding, relationship to the project, and ability to take protective action.
@@ -165,7 +197,21 @@ Priority stakeholders and target-audience groups for Clendening Dam include thos
 The stakeholder list should be reviewed and updated periodically to reflect changes in project conditions, partner organizations, local points of contact, and communication needs.
 
 
-> Review task: recover stakeholder matrix.
+### Preliminary stakeholder and target audience matrix
+
+The following is a proposed audience classification derived from the existing narrative and workshop synthesis; named contacts, participation, reach and preferred channels require confirmation.
+
+| Audience | Communication need | Proposed channel | Objective |
+|---|---|---|---|
+| Downstream agricultural stakeholders | Operations, water levels, authority limits, two-way dialogue | Targeted meetings, official data and FAQs | OBJ-01, OBJ-06 |
+| Residents and businesses in affected areas | Residual risk, alerts and protective actions | Approved mailers, flyers, web and events | OBJ-03, OBJ-05, OBJ-06 |
+| County and state emergency managers and first responders | Roles, coordination and continuity | Tabletop exercises, contact networks | OBJ-02, OBJ-04 |
+| Local officials and infrastructure operators | Responsibilities, consequences and coordination | Targeted coordination meetings | OBJ-02, OBJ-04 |
+| Recreational users and visitors | Project purpose and residual risk | Signs, brochures, events and displays | OBJ-03, OBJ-05 |
+| Partner agencies including MWCD and ODNR | Consistent roles and referrals | Cross-agency coordination | OBJ-02, OBJ-06 |
+| USACE project personnel | Consistent approved messages and referral resources | Internal coordination and reference materials | OBJ-01–OBJ-06 |
+
+Source basis: sections/12_appendix_d_risk_communication_workshop_summary.md; sections/05_plan_formulation_and_evaluation.md; alternatives.csv. Validate against original workshop records and stakeholder information before formal review.
 
 ## Current Risk Assessment and Mitigation Efforts
 
