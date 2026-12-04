@@ -213,6 +213,16 @@ The following is a proposed audience classification derived from the existing na
 
 Source basis: sections/12_appendix_d_risk_communication_workshop_summary.md; sections/05_plan_formulation_and_evaluation.md; alternatives.csv. Validate against original workshop records and stakeholder information before formal review.
 
+### Workshop evidence and audience access considerations
+
+The July 29, 2026 workshop report (Major Communication Problems; Constraints; Part II, Stakeholder Identification and Proposed Planning Objectives) and summary (sections 2–4) support the six objectives and eight planning problem categories. Staff described agricultural disagreements as involving operating preferences and trust as well as information needs; engagement should therefore include listening, documenting concerns and obtaining approved Water Management responses rather than assuming an information deficit. Staff observations are not independently measured public attitudes.
+
+The workshop identified limited staffing, restricted official social-media messaging, limited routine visitor contact, poor cellular coverage and potential road-access disruptions. Provide plain-language printed materials and partner-mediated outreach alongside digital resources. Confirm accessibility needs with audience representatives rather than assuming demographic characteristics. The communication workbook, slides 24–28, supports defining realistic engagement aims and addressing barriers to information.
+
+The stakeholder inventory includes Ohio EMA, Ohio DOT, county EMAs (Harrison, Tuscarawas and Coshocton), local fire and EMS, sheriff offices, township trustees, camps, marinas, boating groups, churches, Red Cross, hospitals and nursing homes. EPA and US Fish and Wildlife Service were also identified; confirm relevance to Clendening before assigning engagement commitments. Piedmont access concerns are regional context, not established Clendening consequences. Confirm the geographic coverage and relevance of all listed audiences.
+
+The workshop report refers to a 2024 Salt Fork exercise, while the draft identifies a 2022 joint exercise. Verify dates and whether these were separate events against exercise records.
+
 ## Current Risk Assessment and Mitigation Efforts
 
 ### Current Risk Assessment and Dam Safety Classification
