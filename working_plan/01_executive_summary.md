@@ -18,7 +18,7 @@ The recommended strategy includes 21 primary measures, four supporting measures 
 
 ## Implementation and budget
 
-The five-year FY2028–FY2032 planning estimate is $176,700 for 1,178 labor hours at $150 per hour. Travel and materials are not populated in the budget export; this estimate is not an approved funding commitment or complete implementation cost. Proposed implementation begins with coordination and materials within six months of approval, followed by priority engagement within six to twelve months and sustained activities beginning within twelve months. Fiscal-year alignment, office assignments and measure-level resources require confirmation.
+The five-year FY2028–FY2032 estimated implementation cost is $180,200, including $176,700 for 1,178 labor hours at $150 per hour, $2,500 for travel, and $1,000 for materials, printing and production. The estimate allocates $73,200 to FY2028 and $107,000 across FY2029–FY2032. These are planning estimates, not approved funding commitments. Proposed implementation begins with coordination and materials within six months of approval, followed by priority engagement within six to twelve months and sustained activities beginning within twelve months. Fiscal-year alignment, office assignments and measure-level resources require confirmation.
 
 Performance monitoring will distinguish completed activities from evidence of stakeholder understanding, coordination and preparedness. The RCP will be reviewed periodically and when significant changes in risk information, project conditions or stakeholder needs warrant revision. The plan does not modify approved operating rules, emergency responsibilities or project authorities.
 
