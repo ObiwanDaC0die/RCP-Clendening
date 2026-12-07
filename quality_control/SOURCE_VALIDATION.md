@@ -25,7 +25,7 @@ Reviewed workshop report and summary text, and selected relevant slides of both 
 | Measure scaling | Binder 166 | Confirm scope and frequency |
 | Alternative formulation | Binder 174 | Five alternatives developed; dependencies and differentiation require review |
 | Evaluation criteria | Binder 183 | Four criteria align; scores and efficiency evidence still require validation |
-| Budget | Workbook 55, 58 | Labor reconciled; nonlabor and measure-level costs pending |
+| Budget | Workbook 55, 58 | Labor and nonlabor totals reconciled to $180,200; measure-level costs pending |
 | Action matrix | Workbook 61 | Existing matrix supplemented with implementation log controls |
 | Evaluation and adaptation | Binder 205; workbook 65–69 | Formative and summative evaluation added; collection methods and targets pending |
 
