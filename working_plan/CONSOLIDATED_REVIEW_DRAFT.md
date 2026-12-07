@@ -1,6 +1,6 @@
 # Clendening Dam Risk Communication Plan — consolidated working draft
 
-**Review status:** Preliminary internal review copy; not approved. Technical source verification, figures, Appendix E, guidance, workbook formulas and Word integration remain outstanding. Individual working chapters remain the editable sources.
+**Review status:** Draft; not approved. See quality_control/INTEGRATED_QA.md for open gates. Modular Markdown is authoritative.
 
 # Front Matter
 
@@ -15,7 +15,6 @@ Huntington District, Great Lakes and Ohio River Division
 Date
 
 Page left intentionally blank
-
 
 ---
 
@@ -42,8 +41,6 @@ The recommended strategy includes 21 primary measures, four supporting measures 
 The five-year FY2028–FY2032 planning estimate is $176,700 for 1,178 labor hours at $150 per hour. Travel and materials are not populated in the budget export; this estimate is not an approved funding commitment or complete implementation cost. Proposed implementation begins with coordination and materials within six months of approval, followed by priority engagement within six to twelve months and sustained activities beginning within twelve months. Fiscal-year alignment, office assignments and measure-level resources require confirmation.
 
 Performance monitoring will distinguish completed activities from evidence of stakeholder understanding, coordination and preparedness. The RCP will be reviewed periodically and when significant changes in risk information, project conditions or stakeholder needs warrant revision. The plan does not modify approved operating rules, emergency responsibilities or project authorities.
-
-
 
 ---
 
@@ -93,8 +90,6 @@ For risk communication planning purposes, the planning area should be considered
 The primary counties within the planning area are Harrison, Tuscarawas, and Guernsey Counties, Ohio. State-level stakeholders include the Ohio Emergency Management Agency and other state agencies with emergency response, transportation, public safety, environmental, and infrastructure responsibilities.
 
 This planning area establishes the geographic and organizational basis for identifying stakeholders, assessing communication needs, tailoring messages, and conducting outreach activities.
-
-
 
 ---
 
@@ -313,6 +308,16 @@ The following is a proposed audience classification derived from the existing na
 
 Source basis: sections/12_appendix_d_risk_communication_workshop_summary.md; sections/05_plan_formulation_and_evaluation.md; alternatives.csv. Validate against original workshop records and stakeholder information before formal review.
 
+### Workshop evidence and audience access considerations
+
+The July 29, 2026 workshop report (Major Communication Problems; Constraints; Part II, Stakeholder Identification and Proposed Planning Objectives) and summary (sections 2–4) support the six objectives and eight planning problem categories. Staff described agricultural disagreements as involving operating preferences and trust as well as information needs; engagement should therefore include listening, documenting concerns and obtaining approved Water Management responses rather than assuming an information deficit. Staff observations are not independently measured public attitudes.
+
+The workshop identified limited staffing, restricted official social-media messaging, limited routine visitor contact, poor cellular coverage and potential road-access disruptions. Provide plain-language printed materials and partner-mediated outreach alongside digital resources. Confirm accessibility needs with audience representatives rather than assuming demographic characteristics. The communication workbook, slides 24–28, supports defining realistic engagement aims and addressing barriers to information.
+
+The stakeholder inventory includes Ohio EMA, Ohio DOT, county EMAs (Harrison, Tuscarawas and Coshocton), local fire and EMS, sheriff offices, township trustees, camps, marinas, boating groups, churches, Red Cross, hospitals and nursing homes. EPA and US Fish and Wildlife Service were also identified; confirm relevance to Clendening before assigning engagement commitments. Piedmont access concerns are regional context, not established Clendening consequences. Confirm the geographic coverage and relevance of all listed audiences.
+
+The workshop report refers to a 2024 Salt Fork exercise, while the draft identifies a 2022 joint exercise. Verify dates and whether these were separate events against exercise records.
+
 ## Current Risk Assessment and Mitigation Efforts
 
 ### Current Risk Assessment and Dam Safety Classification
@@ -371,7 +376,6 @@ Under a non-breach MHP scenario, estimated property damages are approximately $2
 Clendening Dam provides an estimated annual flood risk management benefit of $4.94 million and an estimated annual recreational benefit of $80,910. These benefits should be considered alongside the residual flood and dam safety risks associated with large flood events and potential dam failure scenarios.
 
 Unless otherwise noted, the risk, consequence, economic-impact, and project-benefit estimates in this section are derived from the Clendening Dam Periodic Assessment and Semi-Quantitative Risk Assessment completed in July 2024.
-
 
 ---
 
@@ -613,8 +617,6 @@ Table 3.3 reproduces the classifications in alternatives.csv. Objective links ar
 - Confirm scoring rubric, original scoring rationale and relative resource assumptions. No alternative score or workbook classification has been changed.
 
 Source: measures_&_alternatives_workbook/alternatives.csv; sections/05_plan_formulation_and_evaluation.md; working_plan/03_existing_and_future_without_project.md.
-
-
 
 ---
 
@@ -867,6 +869,23 @@ The following messages provide the foundation for public-facing and partner-faci
 - Residents, businesses, and organizations are responsible for understanding their local flood risk, maintaining preparedness plans, and following directions from local emergency officials.
 
 
+## Workshop follow-up and implementation controls
+
+The workshop report (Suggested Follow-Up Actions) identifies the following candidate implementation actions. These are proposed refinements of selected measures, not additional approved measures or funding commitments.
+
+| Follow-up | Existing measure linkage | Confirmation needed |
+|---|---|---|
+| Obtain approved analysis of agricultural operational requests | M-01, M-31 | Water Management analysis and release |
+| Verify local dam-specific emergency plans, evacuation planning and vulnerable-facility coordination | M-10, M-32, M-34 | EMA and Dam Safety concurrence |
+| Coordinate agency-role messages | M-33, M-36 | Partner review |
+| Prepare fair materials and staff talking points, FAQs and referrals | M-13, M-15, M-21, M-36 | Technical and PAO clearance |
+| Prepare construction communication | M-12, M-13, M-30 | Project schedule, approved scope and messaging |
+| Clarify social-media approval requirements | M-11 | PAO process |
+| Document existing informal outreach | P-01, M-05 | Feasible recordkeeping |
+| Preserve exercise lessons and orient new personnel | M-10, M-32, P-01 | Exercise follow-up responsibilities |
+
+Consistent with communication workbook slides 61 and 65–69, maintain a controlled implementation log with responsible contact, due date or recurrence, status and notes. Evaluate during implementation and at phase completion; record the metric, collection method, timing and responsible office for each objective. Use approved existing records and partner feedback where feasible; establish baseline and targets with the PDT before claiming outcome achievement. Review findings and adjust activities through the applicable approval process.
+
 ---
 
 # REFERENCES
@@ -883,7 +902,6 @@ The following messages provide the foundation for public-facing and partner-faci
 - U.S. Army Corps of Engineers, Huntington District. Beech Fork Dam Risk Communication Plan. Reference for structure only; confirm publication date.
 - U.S. Army Corps of Engineers. EC 1110-2-6074. Verify current title, date and applicability.
 
-
 ---
 
 # Appendix A Project Description for the National Inventory of Dams
@@ -892,20 +910,17 @@ The United States Army Corps of Engineers (USACE) built Clendening Dam in 1937 a
 
 Since Clendening Dam was constructed it has successfully helped mitigate flood damage on multiple occasions by holding back excess water from large storm events and releasing the water in a controlled fashion. Notable historical flood events in the region occurred in January 1959, February 1979, August 1980, and January 2005, in which the dam prevented significant flooding in the nearby Village of Tippecanoe, the City of Uhrichsville, and other downstream communities. Seepage immediately downstream of the dam has been prevalent at the project since construction in 1937. In effort to reduce this seepage, remedial measures were completed in the 1970’s and 1980’s, such as grouting at each end of the dam and constructing a seepage blanket with relief wells along the downstream toe of the dam. Some seepage is still prevalent at the project; however, it has been significantly reduced.
 
-
 ---
 
 # Appendix B Risk Characterization
 
 Dams do not eliminate all risk of flooding. USACE works to address all types of flood risk associated with the dam. Dams have limited capacity to store water. Water may be released through the dam to manage water levels up or downstream or to relieve pressure on the dam to maintain its structural integrity. Severe weather events that bring inconsistent or larger amounts of water into the system can also lead to dam releases or in some cases overwhelm and lead to issues occurring at a dam. More detail related to this specific dam will be added at a future time.
 
-
 ---
 
 # Appendix C Risk Management Measures for the National Inventory of Dams
 
 There are numerous activities that USACE conducts on a day to day basis to help manage risk at Clendening Dam. The dam is well maintained through continuous operations and maintenance activities, and USACE conducts detailed inspections of the dam during both normal lake levels and during flood events. Supplementing these inspections, the dam has a specialized instrumentation and monitoring system to allow USACE staff to continually evaluate the dam for changing conditions. Robustness of the dam is being improved with implementation of an Interim Risk Reduction Measures Plan (IRRMP) to address specific risk concerns while long-term remedial measures are pursued. Risk management and emergency response actions are being supported by conducting emergency exercises and dam safety training with USACE staff and local and state emergency responders. Additionally, the dam’s Emergency Action Plan is routinely updated in an effort to improve emergency response actions, and flood fighting materials are stored onsite in case of an emergency. The project is scheduled to undergo an Issue Evaluation Study (IES), where the risks identified for the project will be further evaluated.
-
 
 ---
 
@@ -978,7 +993,6 @@ The following measures comprise the Balanced Effort Strategy:
 - Written post-exercise procedures, action trackers, and updated contact lists.
 - Pre-construction communication materials for visible dam safety work, rehabilitation, or other project changes.
 - Performance monitoring, stakeholder feedback, and periodic RCP updates.
-
 
 ---
 
