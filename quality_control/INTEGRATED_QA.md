@@ -4,7 +4,7 @@
 - 37 CSV measure rows; 37 formulation rows; 0 classification mismatches.
 - 27 selected measures; 27 action rows; 0 missing or misclassified selected rows.
 - 0 objective-link discrepancies between formulation and action matrix.
-- Labor estimate: 1,178 hours at $150/hour = $176,700; annual and office totals reconcile. Source total-hours cell is zero; nonlabor costs unpopulated.
+- Labor estimate: 1,178 hours at $150/hour = $176,700; annual and office totals reconcile. Updated source reports 1,178 total hours, $2,500 travel and $1,000 materials/printing/production; annual and category totals reconcile to $180,200.
 - Executive summary, four chapters, references and five available appendices assembled into working_plan/CONSOLIDATED_REVIEW_DRAFT.md.
 - DSAC table reference and Chapter 4 budget/action/roles table sequence corrected.
 
