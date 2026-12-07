@@ -1,6 +1,6 @@
 # Executive Summary
 
-The Clendening Dam Risk Communication Plan (RCP) recommends a structured approach to communicating dam safety and flood risk, improving stakeholder understanding, strengthening emergency coordination, and equipping project personnel with consistent communication resources. The plan focuses on Clendening Dam while recognizing overlapping stakeholder relationships with Tappan and Piedmont Dams.
+The Clendening Dam Risk Communication Plan (RCP) recommends a structured approach to communicating dam safety and flood risk, improving stakeholder understanding, strengthening emergency coordination, and equipping project personnel with consistent communication resources. The plan focuses on Clendening Dam while recognizing overlapping stakeholder relationships with Tappan and Piedmont Dams. The plan supports risk communication activities consistent with ER 1110-2-1156. 
 
 ## Current risk assessment
 
