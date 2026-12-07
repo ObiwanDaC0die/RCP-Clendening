@@ -11,7 +11,7 @@ Goal: complete the authoritative Markdown RCP for formal review. Status reflects
 | Review applicable guidance | Pending | Requirements and applicability recorded |
 | Compare master draft against reference | Preliminary Markdown comparison complete | Evidence-based gap analysis |
 | Reconcile workshop evidence | Initial source crosswalk complete; PDT confirmation pending | Findings traceable to sources |
-| Reconcile alternatives workbook | CSV classifications and labor totals checked; formulas pending | Measures, evaluation and selection verified |
+| Reconcile alternatives workbook | CSV classifications and labor/nonlabor totals checked ($180,200); formulas pending | Measures, evaluation and selection verified |
 | Revise sections | Four chapters and executive summary refined; validation pending | Gaps resolved or explicitly flagged |
 | Establish local build pipeline | Implemented; execution testing pending | Verify assembly, QA and Word/PDF generation locally |
 | Produce Word/PDF deliverables | Pending | Outputs generated from validated authoritative Markdown and checked |
