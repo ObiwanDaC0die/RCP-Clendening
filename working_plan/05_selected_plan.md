@@ -4,13 +4,13 @@ The recommended alternative is the Balanced Effort Strategy, subject to review a
 
 ## Scope of Work and Budget
 
-The FY2028–FY2032 budget export identifies estimated labor costs of $176,700 for 1,178 hours at $150 per hour. Travel and materials costs are not populated; this is not a comprehensive cost estimate or approved funding commitment.
+The FY2028–FY2032 budget export identifies an estimated implementation cost of $180,200, comprising $176,700 for 1,178 labor hours at $150 per hour, $2,500 for travel, and $1,000 for materials, printing and production. These estimates do not constitute approved funding commitments.
 
-### Five-year labor budget
+### Five-year implementation budget
 
-Table 4.1. Estimated labor requirements by fiscal year
+Table 4.1. Estimated labor requirements and implementation costs by fiscal year
 
-| Office | FY28 hours | FY29 hours | FY30 hours | FY31 hours | FY32 hours | Total hours | Total labor cost |
+| Office | FY28 hours | FY29 hours | FY30 hours | FY31 hours | FY32 hours | Total hours | Total cost |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | ECD-D | 180 | 21 | 21 | 21 | 30 | 273 | $40,950 |
 | PMD-F | 144 | 98 | 96 | 96 | 96 | 530 | $79,500 |
@@ -20,8 +20,11 @@ Table 4.1. Estimated labor requirements by fiscal year
 | EM | 16 | 3 | 3 | 3 | 3 | 28 | $4,200 |
 | Total hours | 480 | 172 | 170 | 170 | 186 | 1,178 | $176,700 |
 | Annual labor cost | $72,000 | $25,800 | $25,500 | $25,500 | $27,900 | — | $176,700 |
+| Travel cost | $900 | $400 | $400 | $400 | $400 | — | $2,500 |
+| Materials / printing / production cost | $300 | $175 | $175 | $175 | $175 | — | $1,000 |
+| **Total implementation cost** | **$73,200** | **$26,375** | **$26,075** | **$26,075** | **$28,475** | — | **$180,200** |
 
-Source: budget_by_fy.csv. Totals recalculated from office rows; the source total-hours cell displays zero. Travel and production costs are unpopulated. No measure-level allocations are available in the export. FY28 is the first budget year, not a confirmed approval date; align relative phases to fiscal years after approval and funding confirmation.
+Source: budget_by_fy.csv. Office labor hours, labor costs, travel and materials costs reconcile to the updated source totals. No measure-level allocations are available in the export. FY28 is the first budget year, not a confirmed approval date; align relative phases to fiscal years after approval and funding confirmation.
 
 ### Selected measure scope and proposed action matrix
 
